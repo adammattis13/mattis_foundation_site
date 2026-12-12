@@ -3,6 +3,25 @@
     'use strict';
     document.documentElement.classList.remove('no-js');
 
+    const film = document.querySelector('#kj-video a');
+    const player = document.querySelector('.kj-player');
+    if (film && player && typeof player.showModal === 'function') {
+        film.setAttribute('aria-haspopup', 'dialog');
+        film.addEventListener('click', event => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            const frame = document.createElement('iframe');
+            frame.title = 'Adam Mattis on surviving the attack — The Rugged Path Podcast';
+            frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+            frame.referrerPolicy = 'strict-origin-when-cross-origin';
+            frame.src = 'https://www.youtube-nocookie.com/embed/_P3lqE7HbTw?autoplay=1&playsinline=1&rel=0';
+            player.showModal();
+            player.append(frame);
+        });
+        player.querySelector('button').addEventListener('click', () => player.close());
+        player.addEventListener('close', () => player.querySelector('iframe')?.remove());
+    }
+
     const toggle = document.querySelector('.nav-toggle');
     const menu = document.querySelector('.mobile-menu');
     const desktop = window.matchMedia('(min-width: 1025px)');

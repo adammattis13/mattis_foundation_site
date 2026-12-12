@@ -25,7 +25,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; script-src 'self' 'sha256-wNpkOjN2PMymYweM4r+8Q16hMEcTPFANPQrm0vSwOAk=' 'sha256-If8GSMI/fU80Tprc4T1rYc1cQAGnEFAZyXfSyoVYwvE=' 'sha256-+Hn1blB2RVgjakw0iCLtreaqbPkXa2sYiYA8p2N0wzc=' 'sha256-bq7fjrFC09xju0qNAwSOxWZaX3VQHg4NnzdNKZMtOyw=' 'sha256-/ReDcW7l0On1o/hon7ae7j//JpixUrZo0uVbkDDDxZs=' 'sha256-p7wAEr6g0kkEUzoHkdTHFN/FtreF8cAtu2iQjTelgDI=' 'sha256-2b4DAm8XUtZ23b3FKGV/5/98bDp+MbV9V7P5/W75pvI='; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://images.unsplash.com; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'none'; script-src 'self' 'sha256-wNpkOjN2PMymYweM4r+8Q16hMEcTPFANPQrm0vSwOAk=' 'sha256-If8GSMI/fU80Tprc4T1rYc1cQAGnEFAZyXfSyoVYwvE=' 'sha256-+Hn1blB2RVgjakw0iCLtreaqbPkXa2sYiYA8p2N0wzc=' 'sha256-bq7fjrFC09xju0qNAwSOxWZaX3VQHg4NnzdNKZMtOyw=' 'sha256-/ReDcW7l0On1o/hon7ae7j//JpixUrZo0uVbkDDDxZs=' 'sha256-p7wAEr6g0kkEUzoHkdTHFN/FtreF8cAtu2iQjTelgDI=' 'sha256-2b4DAm8XUtZ23b3FKGV/5/98bDp+MbV9V7P5/W75pvI='; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://images.unsplash.com; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'none'; object-src 'none'; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; upgrade-insecure-requests"
         }
       ]
     },
