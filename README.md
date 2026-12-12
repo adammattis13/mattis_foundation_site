@@ -1,6 +1,6 @@
 # The Mattis Foundation website
 
-Eight static HTML pages with shared CSS and JavaScript. No package installation or build step is required. Hosting remains on Vercel, connected to this GitHub repository.
+Nine static HTML pages with shared CSS and JavaScript. No package installation or build step is required. Hosting remains on Vercel, connected to this GitHub repository.
 
 ## Preview and checks
 
@@ -10,7 +10,8 @@ Run `python3 scripts/check_site.py` for local link/anchor, asset, navigation, fo
 
 ## Pages and shared code
 
-- `index.html`: mission, two programs, impact overview, founder story, benefit dinner, general inquiry.
+- `index.html`: mission, scholarship and proposed motocross pilot, impact archive link, founder story, benefit dinner, general inquiry.
+- `open-gate-moto.html`: proposed pilot only. Family, mentor, host and partnership inquiries route to the homepage form. Keep both AI concept captions until replaced with cleared photography.
 - `scholarship.html`: next cycle **2027**, application status, previously published award and eligibility details, preparation and FAQ.
 - `community-fund.html`: focus areas, past support, community support inquiry.
 - `our-impact.html`: past areas of support and scholarship plans; no unverified aggregate totals or invented outcomes.
@@ -18,11 +19,11 @@ Run `python3 scripts/check_site.py` for local link/anchor, asset, navigation, fo
 - `evening-under-the-oaks.html`: benefit purpose, next-event inquiry, experience and attendance details.
 - `privacy.html`: factual description of forms and external services; contact for data questions.
 - `404.html`: recovery routes, including on nested missing URLs.
-- `css/base.css`, `css/components.css`, `css/pages.css`: shared visual system and responsive layouts.
+- `css/base.css`, `css/components.css`, `css/pages.css`, `css/editorial.css`: shared visual system and responsive layouts.
 - `js/main.js`: accessible menu and progressively enhanced inquiries; URL `interest` values must match existing select options.
 - `vercel.json`: deployed security/cache headers. Asset filenames are not content-hashed and must revalidate.
 
-Navigation and footer are intentionally included in every page so they work without JavaScript. Keep all eight consistent. Asset paths begin at `/`; preview over HTTP. Retain the uppercase U in `assets/Union3.webp` if using that image.
+Navigation and footer are intentionally included in every page so they work without JavaScript. Keep all nine consistent. Asset paths begin at `/`; preview over HTTP. Retain the uppercase U in `assets/Union3.webp` if using that image.
 
 ## Confirmed content and publication gates
 
