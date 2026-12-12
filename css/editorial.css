@@ -81,3 +81,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid cur
 .classic-hero .intro{margin-top:8px}
 .classic-hero .links{flex-wrap:wrap}
 @media(min-width:1025px) and (max-width:1200px){.nav-links{gap:12px}.nav-menu{gap:14px}.nav-link{font-size:13px}.nav .nav-cta{padding-inline:14px}}
+
+.weekend{padding-top:48px;scroll-margin-top:95px}
+.weekend h2{margin:30px 0 10px}
+.weekend-block{display:grid;grid-template-columns:32% 1fr;gap:5%;border-top:2px solid #121212;padding:34px 0;margin-top:32px}
+.weekend-block h3{margin-top:12px;font-size:clamp(26px,3vw,42px)}
+.weekend-block dl{margin:0}
+.weekend-block dl>div{display:grid;grid-template-columns:12rem 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.weekend-block dl>div:first-child{padding-top:0}
+.weekend-block dt{font:500 14px/1.6 var(--mono)}
+.weekend-block dd{margin:0;line-height:1.55}
+.weekend-block dd p{margin-top:5px}
+@media(max-width:850px){.weekend-block{grid-template-columns:1fr;gap:22px;padding:24px 0 0}.weekend-block dl>div{grid-template-columns:1fr;gap:5px}}
