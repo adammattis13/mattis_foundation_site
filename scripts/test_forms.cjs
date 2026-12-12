@@ -12,7 +12,7 @@ function setup(page, fetchImpl, search = '') {
   const field = (value) => ({ value, type: 'text', validity: '', setCustomValidity(message) { this.validity = message; } });
   const name = field('Test User'), email = field('test@example.invalid'), message = field('Local mocked test');
   const interest = field('donate');
-  interest.options = ['general','scholarship','donate','community-fund','volunteer','event'].map(value => ({value}));
+  interest.options = ['general','scholarship','donate','volunteer','event'].map(value => ({value}));
   const fields = [name,email,message,interest];
   const handlers = {}, attrs = {};
   const clone = () => ({cloneNode: clone});
@@ -43,7 +43,7 @@ function setup(page, fetchImpl, search = '') {
 }
 
 (async()=>{
-  for (const page of ['index.html','giving.html','community-fund.html']) {
+  for (const page of ['index.html','giving.html']) {
     let resolveRequest, request;
     const form = setup(page, (url, options)=>{request={url,options};return new Promise(r=>{resolveRequest=r;});},'?interest=event');
     assert.equal(form.interest.value,'event');
@@ -86,5 +86,5 @@ function setup(page, fetchImpl, search = '') {
     const unsafe=setup(page,()=>Promise.resolve({ok:true}),'?interest=%3Cscript%3E');
     assert.equal(unsafe.interest.value,'donate','unknown query values must be ignored');
   }
-  console.log('PASS: all three inquiry forms; success, HTTP failure, network failure, timeout, duplicate suppression, whitespace validation, safe topic routing. No network requests sent.');
+  console.log('PASS: both inquiry forms; success, HTTP failure, network failure, timeout, duplicate suppression, whitespace validation, safe topic routing. No network requests sent.');
 })().catch(error=>{console.error(error);process.exitCode=1;});

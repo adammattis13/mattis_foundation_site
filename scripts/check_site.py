@@ -64,14 +64,14 @@ for name, page in pages.items():
     text = page.path.read_text()
     forms = sum(t == 'form' for t, _ in page.tags)
     check(text.count('name="_gotcha"') == forms, f'{name}: each form needs honeypot')
-    for label, href in [('Scholarship','/scholarship.html'),('Community Fund','/community-fund.html'),('Our Impact','/our-impact.html'),('Support Our Work','/giving.html')]:
+    for label, href in [('Scholarship','/scholarship.html'),('Our Impact','/our-impact.html'),('Support Our Work','/giving.html')]:
         check(href in page.links, f'{name}: missing shared route {label}')
 
 scholarship = (ROOT / 'scholarship.html').read_text()
 check('Next scholarship cycle: 2027' in scholarship, 'Scholarship next cycle must be 2027')
 check('dates have not yet been announced' in scholarship, 'Scholarship must clearly state pending dates')
 check(not any(t == 'form' for t, _ in pages['scholarship.html'].tags), 'Do not collect applications against expired cycle')
-check(sum(t == 'form' for p in pages.values() for t, _ in p.tags) == 3, 'Expected three inquiry forms')
+check(sum(t == 'form' for p in pages.values() for t, _ in p.tags) == 2, 'Expected two inquiry forms')
 for name in pages:
     check(not re.search(r'1000\+|\$150K\+|10\+|Apply Now|Now Accepting|Active Relief', (ROOT / name).read_text()), f'{name}: stale/unverified claim')
 config = json.loads((ROOT / 'vercel.json').read_text())
