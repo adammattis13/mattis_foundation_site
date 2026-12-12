@@ -29,7 +29,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid cur
 .spread .links a:not(.btn):hover{color:var(--green)}.spread.solo .rail{display:block}.spread.solo .intro{max-width:62ch}
 #home h1{font-size:clamp(50px,6.85vw,102px)}#home h1 i{font-size:.72em;margin-top:10px}
 #scholarship h1{font-size:clamp(45px,5.8vw,84px)}#scholarship h1 i{font-size:.92em}
-#open-gate-moto h1 i{font-size:1.45em}#open-gate-moto .spread img{aspect-ratio:1.38;object-fit:cover;object-position:89% 50%}
+#open-gate-moto h1 i{font-size:1.45em}#open-gate-moto .spread img{aspect-ratio:1.38;object-fit:cover;object-position:50% 10%}
 .folio{padding-block:14px;border-bottom:1px solid #818581;gap:12px}.contents{padding-top:28px}.contents a,.next>div:not(.folio){display:grid;grid-template-columns:10% 1fr 17% 44px;gap:24px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
 .contents h2{font-size:clamp(30px,3.25vw,52px)}.contents a:hover h2,.manifest a:hover{color:#4e6510}
 .contents .num,.next .num,.ride h2 span{font:700 clamp(36px,4vw,64px)/.95 var(--display);color:var(--black);font-style:italic}
@@ -38,7 +38,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid cur
 .feature img{width:100%;height:auto}.feature figcaption{color:var(--muted)}.feature p,.ride p:not(.pull),.manifest{margin:18px 0;font-size:18px}
 .feature a,.manifest a,.base .links a:not(.btn){font-weight:600;text-decoration:underline;text-underline-offset:6px}
 .story-section .eyebrow,.story-section h2 em,.footer-tagline,.cycle-banner .eyebrow{color:var(--green)}
-.story-section .story-portraits img{aspect-ratio:auto}.story-copy blockquote,.pull{font:400 clamp(24px,2.4vw,36px)/1.26 var(--serif);letter-spacing:-.03em}
+.story-section .story-portraits img{aspect-ratio:3/4;object-fit:cover}.story-copy blockquote,.pull{font:400 clamp(24px,2.4vw,36px)/1.26 var(--serif);letter-spacing:-.03em}
 .story-copy>p:not(.eyebrow){font:400 19px/1.6 var(--serif);color:var(--bone)}.story-section .btn-secondary,.cycle-banner .btn-secondary{color:var(--black);background:var(--green)}
 .cycle-section,.status{background:#262826;color:var(--bone);border-top:1px solid #464846}
 .status{gap:28px;justify-content:space-between;padding:26px var(--gutter);line-height:1.55}.status b{font:500 13px var(--mono);color:var(--green)}.status span{max-width:65ch;font-size:15px}.status a{flex:none}
