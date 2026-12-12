@@ -64,7 +64,8 @@ for name, page in pages.items():
     text = page.path.read_text()
     forms = sum(t == 'form' for t, _ in page.tags)
     check(text.count('name="_gotcha"') == forms, f'{name}: each form needs honeypot')
-    for label, href in [('Scholarship','/scholarship.html'),('Our Impact','/our-impact.html'),('Support Our Work','/giving.html')]:
+    check('evening-under-the-oaks' not in text.lower() and 'evening under the oaks' not in text.lower(), f'{name}: retired event still present')
+    for label, href in [('Open Gate Classic','/open-gate-classic.html'),('Scholarship','/scholarship.html'),('Our Impact','/our-impact.html'),('Support Our Work','/giving.html')]:
         check(href in page.links, f'{name}: missing shared route {label}')
 
 scholarship = (ROOT / 'scholarship.html').read_text()
