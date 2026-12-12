@@ -64,3 +64,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid cur
 #open-gate-moto .spread img{height:auto}
 @media(max-width:1100px){.nav-links{gap:15px}.nav-menu{gap:16px}}
 @media(max-width:700px){.spread .links a{min-height:44px;display:inline-flex;align-items:center}.spread h1{font-size:min(12vw,74px)}}
+
+.classic-date{background:#bada55;color:#121212;padding:36px 0}
+.classic-date .container{display:grid;grid-template-columns:1.2fr 1fr auto;align-items:center;gap:24px}
+.classic-date h2,.classic-date .classic-when{font:700 clamp(36px,4vw,68px)/1 'Barlow Condensed','Arial Narrow',Impact,sans-serif;letter-spacing:-.025em;text-transform:uppercase;margin:6px 0 0}
+.classic-date h2 i{display:inline-block;transform:skew(-9deg);font-style:normal}
+.classic-date .classic-when{font-size:clamp(32px,3.2vw,54px);margin:0 0 8px}
+.classic-date .classic-label{font:500 12px/1.5 'IBM Plex Mono',monospace;letter-spacing:.055em;text-transform:uppercase;margin:0}
+.classic-date a{display:inline-block;background:#121212;color:#f0ede4;font:700 14px/1.5 Inter,system-ui;text-decoration:none;padding:14px 20px;border-radius:4px}
+.classic-date a:hover{background:#363839}.classic-date a:focus-visible{outline:3px solid #121212;outline-offset:4px}
+.classic-date .classic-copy{grid-column:1/-1;margin:0;padding-top:16px;border-top:1px solid #12121266;font:400 16px/1.55 Inter,system-ui;max-width:none}
+@media(max-width:890px){.classic-date .container{grid-template-columns:1fr;gap:18px}.classic-date a{justify-self:start}.classic-date h2{font-size:clamp(38px,10vw,64px)}}

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mattis Foundation//Open Gate Classic//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:open-gate-classic-2027@mattisfoundation.org
+DTSTAMP:20261212T160000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271024
+SUMMARY:Open Gate Classic | Mattis Foundation
+LOCATION:Raleigh area\, North Carolina
+DESCRIPTION:Save the date. Venues and schedule to follow.
+URL:https://www.mattisfoundation.org/open-gate-moto.html#open-gate-classic
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
